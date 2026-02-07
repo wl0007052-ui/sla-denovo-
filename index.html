@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Painel de Notificações</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Painel remoto</p>
+        <h1>Painel de notificações do outro dispositivo</h1>
+      </div>
+      <div class="device-pill">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Dispositivo principal: Galaxy A54</span>
+      </div>
+    </header>
+
+    <main class="app-grid">
+      <section class="card">
+        <h2>Conectar novo aparelho</h2>
+        <p class="muted">
+          Use o código abaixo para parear outro dispositivo e permitir o envio de notificações.
+        </p>
+        <div class="pairing-box">
+          <span>Código de pareamento</span>
+          <strong>8FJ-4K2-9QZ</strong>
+        </div>
+        <button class="primary">Gerar novo código</button>
+      </section>
+
+      <section class="card">
+        <h2>Fluxo de notificações</h2>
+        <p class="muted">Controle o que chega de outro aparelho.</p>
+        <div class="toggle-row">
+          <div>
+            <h3>Sincronização ativa</h3>
+            <p class="muted">Receber todas as notificações em tempo real.</p>
+          </div>
+          <label class="switch">
+            <input type="checkbox" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div class="toggle-row">
+          <div>
+            <h3>Som do alerta</h3>
+            <p class="muted">Tocar som ao receber notificações críticas.</p>
+          </div>
+          <label class="switch">
+            <input type="checkbox" />
+            <span class="slider"></span>
+          </label>
+        </div>
+      </section>
+
+      <section class="card card--full">
+        <div class="card-header">
+          <div>
+            <h2>Notificações recentes</h2>
+            <p class="muted">Últimas mensagens recebidas do outro dispositivo.</p>
+          </div>
+          <button class="ghost">Filtrar</button>
+        </div>
+        <div class="notification-list">
+          <article class="notification">
+            <span class="tag">Banco</span>
+            <div>
+              <h4>Transferência recebida</h4>
+              <p>Pix de R$ 250,00 confirmado às 09:42.</p>
+            </div>
+            <time>Agora</time>
+          </article>
+          <article class="notification">
+            <span class="tag">Mensagens</span>
+            <div>
+              <h4>Camila Silva</h4>
+              <p>"Cheguei no local. Te aviso quando entrar."</p>
+            </div>
+            <time>09:12</time>
+          </article>
+          <article class="notification">
+            <span class="tag">Saúde</span>
+            <div>
+              <h4>Resumo diário</h4>
+              <p>Você atingiu 7.500 passos hoje. Continue assim!</p>
+            </div>
+            <time>08:55</time>
+          </article>
+          <article class="notification">
+            <span class="tag">Segurança</span>
+            <div>
+              <h4>Localização compartilhada</h4>
+              <p>O dispositivo entrou na área segura "Casa".</p>
+            </div>
+            <time>08:22</time>
+          </article>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Aplicativos autorizados</h2>
+        <p class="muted">Gerencie quais apps podem enviar notificações.</p>
+        <ul class="app-list">
+          <li>
+            <span>Mensagens</span>
+            <button class="ghost">Gerenciar</button>
+          </li>
+          <li>
+            <span>Banco XPTO</span>
+            <button class="ghost">Gerenciar</button>
+          </li>
+          <li>
+            <span>Saúde+</span>
+            <button class="ghost">Gerenciar</button>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Automação rápida</h2>
+        <p class="muted">Ações com base no conteúdo recebido.</p>
+        <div class="automation">
+          <div>
+            <h3>Notificação crítica</h3>
+            <p class="muted">Enviar mensagem de confirmação automaticamente.</p>
+          </div>
+          <button class="primary">Ativar</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
